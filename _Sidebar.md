@@ -6,7 +6,7 @@
     <li> test3 컨벤션 </li>
 
 * [Home](Home)
-* [팀규칙](컨벤션)
+* [팀규칙](팀의 방향성)
 * [Installation](Installation)
   * [Requirements](Installation-Requirements)
   * [Steps](Installation-Steps)
