@@ -9,5 +9,7 @@
 * 프로젝트 주제 : 카테고리 별로 카페 추천해주는 서비스, 카페어디?
 * 프로젝트 기획 : [기획 발표 ppt](https://www.canva.com/design/DAF9Vtj0TjM/KSQJe-abD1szeKal6kusgQ/edit)
 
+## 회의기록
+
 ## 참고 링크
 노션 페이지 : [9조 노션](https://www.notion.so/47ae264db2044eb9b8457fe42d709653)
