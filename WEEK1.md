@@ -53,12 +53,9 @@
 
 * 데이터베이스 : aws + PocketBase
 
-* 
-
 * 배포 : Vercel
 
 * TanStack Query, Storybook 사용
-
 
 
 TypeScript를 사용해보자는 방향으로 의견이 모아졌으나, 부트캠프 프로젝트 기간이 짧은 관계로 리액트 프로젝트가 익숙해진 뒤에 사용하기로 함
