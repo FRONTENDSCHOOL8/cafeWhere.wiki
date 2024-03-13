@@ -11,4 +11,4 @@
 * 프로젝트 주제 : 카테고리 별 카페 추천 서비스, 카페어디?
 * 프로젝트 기획 : 
 
-노션 주소 참고: [Notion](https://www.notion.so/47ae264db2044eb9b8457fe42d709653)
+노션 주소 참고: [9조 노션](https://www.notion.so/47ae264db2044eb9b8457fe42d709653)
