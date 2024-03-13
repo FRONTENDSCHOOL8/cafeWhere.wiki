@@ -8,5 +8,6 @@
 * [Contributing](Contributing)
 * [License](License)
 
-## 팀 회고록
+## WEEK 1 팀 회고록
 1. [아이스 브레이킹](아이스브레이킹)
+2. [두식이](두식이)
