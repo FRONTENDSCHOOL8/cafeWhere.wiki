@@ -1,6 +1,6 @@
 ## 📖 컨벤션
 
-* [팀 규칙](팀의방향성)
+* [팀 방향성](팀의방향성)
 * [Installation](Installation)
   * [Requirements](Installation-Requirements)
   * [Steps](Installation-Steps)
