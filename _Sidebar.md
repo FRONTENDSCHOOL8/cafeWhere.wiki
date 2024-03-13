@@ -7,6 +7,3 @@
 * [Usage](Usage)
 * [Contributing](Contributing)
 * [License](License)
-
-WEEK 1 팀 회고록
-1. [아이스 브레이킹](아이스브레이킹)
