@@ -6,7 +6,9 @@
 | **총감독** | **깃허브 관리** | **조원** | **조원** |
 | 👮🏻‍♂️ [junghyunlee0922](https://github.com/junghyunlee0922) | 👮🏻‍♀️ [bambiru](https://github.com/Bambiru) | 👮🏻 [dlehdg](https://github.com/dlehdg) | 👮🏼‍♀️ [mondimhaus](https://github.com/mondimhaus) |
 
-## 프로젝트 기간
-24년 2월 19일 ~ 24년 3월 14일
+## 프로젝트 개요
+* 프로젝트 기간 : 24년 2월 19일 ~ 24년 3월 14일
+* 프로젝트 주제 : 카테고리 별 카페 추천 서비스, 카페어디?
+* 프로젝트 기획 : 
 
-노션 주소 참고: https://www.notion.so/47ae264db2044eb9b8457fe42d709653
+노션 주소 참고: [Notion][https://www.notion.so/47ae264db2044eb9b8457fe42d709653]
