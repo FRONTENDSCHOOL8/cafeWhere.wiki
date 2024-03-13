@@ -9,6 +9,6 @@
 ## 프로젝트 개요
 * 프로젝트 기간 : 24년 2월 19일 ~ 24년 3월 14일
 * 프로젝트 주제 : 카테고리 별 카페 추천 서비스, 카페어디?
-* 프로젝트 기획 : 
+* 프로젝트 기획 : [기획 발표 ppt](https://www.canva.com/design/DAF9Vtj0TjM/KSQJe-abD1szeKal6kusgQ/edit)
 
 노션 주소 참고: [9조 노션](https://www.notion.so/47ae264db2044eb9b8457fe42d709653)
