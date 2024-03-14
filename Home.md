@@ -9,6 +9,11 @@
 * 프로젝트 주제 : 카테고리 별로 카페 추천해주는 서비스, 카페어디?
 * 프로젝트 기획 : [기획 발표 ppt](https://www.canva.com/design/DAF9Vtj0TjM/KSQJe-abD1szeKal6kusgQ/edit)
 
+## 기술 스택
+<div align=center> 
+
+<img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> 
+</div>
 ## 회의기록
 
 ## 참고 링크
