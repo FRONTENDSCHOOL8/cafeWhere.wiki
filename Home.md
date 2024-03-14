@@ -30,10 +30,10 @@
 
 
 ## 회의기록
-- [📌WEEK 1 프로젝트 회의](https://github.com/FRONTENDSCHOOL8/cafeWhere/wiki/%08WEEK-1-:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+- [☕️ WEEK 1 프로젝트 회의](https://github.com/FRONTENDSCHOOL8/cafeWhere/wiki/%08WEEK-1-:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 
 
-- [📌WEEK 2 프로젝트 회의](https://github.com/FRONTENDSCHOOL8/cafeWhere/wiki/WEEK-2-:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EC%9D%98)
+- [☕️ WEEK 2 프로젝트 회의](https://github.com/FRONTENDSCHOOL8/cafeWhere/wiki/WEEK-2-:-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 
 
 
