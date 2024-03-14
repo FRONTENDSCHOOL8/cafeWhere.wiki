@@ -23,11 +23,19 @@
 <br>
 <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white">
 <br>
-
-
-
 </div>
+
+
+
+
+
 ## 회의기록
+
+
+
+
+
+
 
 ## 참고 링크
 노션 페이지 : [9조 노션](https://www.notion.so/47ae264db2044eb9b8457fe42d709653)
